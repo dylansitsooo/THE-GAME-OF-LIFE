@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contacto - Game Evolution</title>
+    <link rel="stylesheet" href="styles.css">
+    <link href="https://fonts.googleapis.com/css2?family=Press+Start+2P&family=Rajdhani:wght@300;500;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+</head>
+<body>
+
+    <button id="sidebarToggle" class="sidebar-toggle"><i class="fas fa-bars"></i></button>
+    <nav class="sidebar" id="sidebar">
+        <div class="sidebar-header">
+            <h2 class="pixel-font">GE<span class="dot">.</span></h2>
+        </div>
+        <ul class="nav-links">
+            <li><a href="index.html"><i class="fas fa-gamepad"></i> INICIO</a></li>
+            <li><a href="historia.html"><i class="fas fa-book-open"></i> HISTORIA</a></li>
+            <li><a href="galeria.html"><i class="fas fa-images"></i> GALERÍA</a></li>
+            <li><a href="contacto.html" class="active"><i class="fas fa-envelope"></i> CONTACTO</a></li>
+        </ul>
+        <div class="sidebar-footer">
+            <p>Juan Baso | Erika Boscan<br>George Murray | Dylan Paez</p>
+        </div>
+    </nav>
+
+    <main class="main-content contact-bg">
+        
+        <div class="contact-container scroll-reveal">
+            <h1 class="pixel-font text-center">JOIN THE GAME</h1>
+            <p class="text-center" style="margin-bottom: 30px; color: #aaa;">
+                ¿Tienes sugerencias para el equipo de desarrollo? Envía tu feedback.
+            </p>
+
+            <div class="form-wrapper">
+                <form class="cyber-form">
+                    <div class="input-group">
+                        <label><i class="fas fa-user"></i> PLAYER NAME:</label>
+                        <input type="text" placeholder="Insert Name..." required>
+                    </div>
+                    
+                    <div class="input-group">
+                        <label><i class="fas fa-at"></i> EMAIL ADDRESS:</label>
+                        <input type="email" placeholder="player1@game.com" required>
+                    </div>
+                    
+                    <div class="input-group">
+                        <label><i class="fas fa-comment-dots"></i> MESSAGE:</label>
+                        <textarea rows="5" placeholder="Write your cheat code here..."></textarea>
+                    </div>
+
+                    <button type="submit" class="neon-btn">
+                        SEND DATA <i class="fas fa-paper-plane"></i>
+                    </button>
+                </form>
+            </div>
+
+            <div class="team-info">
+                <h3>DESARROLLADORES DEL PROYECTO</h3>
+                <div class="team-grid">
+                    <div class="team-member">Juan Baso</div>
+                    <div class="team-member">Erika Boscan</div>
+                    <div class="team-member">George Murray</div>
+                    <div class="team-member">Dylan Paez</div>
+                </div>
+            </div>
+        </div>
+
+        <footer class="main-footer">
+            <div class="footer-bar">© 2025 Game Evolution Project</div>
+        </footer>
+    </main>
+
+    <script src="script.js"></script>
+</body>
+</html>
